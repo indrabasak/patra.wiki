@@ -1,4 +1,4 @@
-[[img/logo-paleblue-candara_215px.png]]
+[[img/logo-black-candara_215px.png]]
 
 
 Patra
