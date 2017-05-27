@@ -1,10 +1,11 @@
-[[img/menagerie.jpg]]
+[[img/logo-paleblue-candara_215px.png]]
+
 
 Patra
 ======================
 Patra is a visualizer of [Dropwizard Metrics](http://metrics.dropwizard.io/).
 
-## Usage
+## Installation
 Download all the HTML, JavaScript and CSS files from the `dist` directory and copy them to the `resources` folder of your java project.
 
 Make modification to the URL specified in the `patra.init` method of `index.html`. By default, it points to: 
@@ -19,3 +20,7 @@ patra.init('metrics/metrics');
 ```
 
 Once your application has started, you should be able to view the metrics by pointing to Patra's `index.html` on any web browser.
+
+## Usage
+
+[[img/patra-demo.gif]]
